@@ -1,5 +1,3 @@
-# Hoop
-
 Provision a platform in AWS with Terraform.
 
 #### Why Hoop?
